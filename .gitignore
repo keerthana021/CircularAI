@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.pkl
+*.db
+.env
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+data/raw/
+data/processed/
+dashboard/evaluation/
+dashboard/powerbi_exports/
